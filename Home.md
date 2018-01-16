@@ -1,2 +1,9 @@
-Welcome to the GEO1005 wiki!
-glad to see u here guys
+This is the plugin '**escapers**' created by TEAM 9 GEO1005
+
+Takis Arapakis
+
+
+Georgios Dimopoulos
+
+
+Teng Wu
